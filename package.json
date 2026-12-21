@@ -1,0 +1,19 @@
+{
+  "name": "inha-capstone-voice-coach",
+  "private": true,
+  "version": "1.0.0",
+  "description": "운동숙제 수행 지원을 위한 음성 안내 시스템 구현 및 기능 검증 (산업공학종합설계)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "analyze": "python3 analysis/analyze_voice_log.py data/voice-log-raw-all.csv"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}

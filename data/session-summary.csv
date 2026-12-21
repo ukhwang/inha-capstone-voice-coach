@@ -1,0 +1,7 @@
+﻿session,version,voice,browser,start_utc,sets,counts,count_median_ms,count_p95_ms,count_max_ms,within125,over1000,missing,duplicate,cue_total,cue_fail,cue_tts,rep_interval_mean_ms,rep_interval_sd_ms,pauses,not_completed_sets,survey
+vs-1d7b00da,ver=3,on,chrome,2026-12-21T11:47:39.485Z,4,60,266.0,709,751,1,0,0,0,32,0,0,4031,11,0,0,3/3/3
+vs-2c7fbf59,ver=3,on,chrome,2026-12-21T11:55:56.115Z,1,10,256.5,273,284,1,0,0,0,9,0,0,4031,8,0,0,3/4/4
+vs-6cb06617,melo,on,chrome,2026-12-21T11:03:17.288Z,4,19,263,1038,1262,0,2,1,0,31,7,15,3166,293,0,0,2/2/2
+vs-7dc49cd2,ver=3,off,chrome,,1,0,,,,0,0,0,0,0,0,0,,,0,0,2/1/1
+vs-83dec1bf,melo,on,chrome,2026-12-21T10:57:26.927Z,4,19,388,1175,1180,0,2,1,0,31,6,16,3168,293,0,0,2/3/2
+vs-87885c2d,ver=3,on,safari,2026-12-21T11:52:19.830Z,3,50,301.0,391,512,0,0,0,0,21,0,0,4030,7,1,1,4/4/4
